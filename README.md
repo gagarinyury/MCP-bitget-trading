@@ -7,6 +7,10 @@
 
 MCP (Model Context Protocol) server for Bitget cryptocurrency exchange. Enables AI assistants to interact with Bitget API for spot & futures trading. Features real-time market data, order management, account balances, leverage control, and position tracking. Supports demo trading with paper trading mode.
 
+<a href="https://glama.ai/mcp/servers/@gagarinyury/MCP-bitget-trading">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@gagarinyury/MCP-bitget-trading/badge" alt="Bitget Trading Server MCP server" />
+</a>
+
 ## ✨ Features
 
 ### 📊 Market Data
